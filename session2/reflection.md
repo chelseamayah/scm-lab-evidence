@@ -1,8 +1,8 @@
-\# Practical Activity 2 – Reflection
+Practical Activity 2 – Reflection
 
 
 
-\## Q1. How do Issues and pull requests together support change control?
+Q1. How do Issues and pull requests together support change control?
 
 
 
@@ -10,7 +10,7 @@ Issues help record the reason for a requested change and explain what needs to b
 
 
 
-\## Q2. Why did the conflict in Part 4 happen, and how could a team reduce such conflicts?
+Q2. Why did the conflict in Part 4 happen, and how could a team reduce such conflicts?
 
 
 
@@ -18,7 +18,7 @@ The conflict happened because two branches changed the same line in the same fil
 
 
 
-\## Q3. What would be lost if people merged straight into main without a pull request?
+Q3. What would be lost if people merged straight into main without a pull request?
 
 
 
